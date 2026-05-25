@@ -1,10 +1,10 @@
-# 🌊 Estrellas - Campamento de Vacaciones
+# 🌊 Campamento Estrellas del Mar
 
-¡Bienvenido al sitio web del **Campamento Estrellas**! Un hermoso campamento de vacaciones en la playa ubicado en **Caló dês Moro**.
+¡Bienvenido al sitio web del **Campamento Estrellas del Mar**! Un hermoso campamento de vacaciones en la playa ubicado en **Caló dês Moro**.
 
-## 📋 Acerca de Estrellas
+## 📋 Acerca de Estrellas del Mar
 
-Estrellas es un campamento de vacaciones de verano que ofrece emocionantes actividades de playa, comidas deliciosas, entretenimiento para todas las edades y recuerdos inolvidables para los campistas.
+Campamento Estrellas del Mar es un campamento de vacaciones de verano que ofrece emocionantes actividades de playa, comidas deliciosas, entretenimiento para todas las edades y recuerdos inolvidables para los campistas.
 
 ---
 
@@ -82,7 +82,7 @@ estrellas/
 
 ---
 
-## ✨ ¿Por Qué Elegir Campamento Estrellas?
+## ✨ ¿Por Qué Elegir Campamento Estrellas del Mar?
 
 - 🎯 **Experiencias Memorables:** Actividades emocionantes en la playa
 - 👨‍👩‍👧‍👦 **Para Todas las Edades:** Diversión garantizada para toda la familia
@@ -93,6 +93,6 @@ estrellas/
 
 ---
 
-**¡Disfruta tu visita al Campamento Estrellas!** 🌊✨
+**¡Disfruta tu visita al Campamento Estrellas del Mar!** 🌊✨
 
-*Campamento Estrellas - Donde las Vacaciones se Convierten en Recuerdos*
+*Campamento Estrellas del Mar - Donde las Vacaciones se Convierten en Recuerdos*
