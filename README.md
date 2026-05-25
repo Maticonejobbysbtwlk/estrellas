@@ -1,27 +1,27 @@
 # 🌊 Estrellas - Campamento de Vacaciones
 
-Welcome to the Estrellas Summer Camp website! A beautiful beach vacation camp located at Caló dês Moro.
+¡Bienvenido al sitio web del Campamento Estrellas! Un hermoso campamento de vacaciones en la playa ubicado en Caló dês Moro.
 
-## About
+## Acerca de
 
-Estrellas is a summer vacation camp offering exciting beach activities, delicious meals, and unforgettable memories for campers.
+Estrellas es un campamento de vacaciones de verano que ofrece emocionantes actividades de playa, comidas deliciosas y recuerdos inolvidables para los campistas.
 
-**Dates:** June 6 - August 31  
-**Location:** Caló dês Moro
+**Fechas:** 6 de junio - 31 de agosto  
+**Ubicación:** Caló dês Moro
 
-## Features
+## Características
 
-- 🏖️ Beach activities (kayaking, volleyball, swimming, water balloons, sandcastle building)
-- 🍽️ Nutritious meals with fresh local ingredients
-- 💸 Affordable pricing (€70/week or €140/two weeks)
-- ⚠️ Safety-focused with clear camp rules
+- 🏖️ Actividades de playa (piragüismo, voleibol de playa, natación, globos de agua, construcción de castillos de arena)
+- 🍽️ Comidas nutritivas con ingredientes frescos locales
+- 💸 Precios asequibles (€70/semana o €140/dos semanas)
+- ⚠️ Enfocado en la seguridad con normas claras del campamento
 
-## How to Use
+## Cómo Usar
 
-Simply open `index.html` in your web browser to view the website.
+Simplemente abre `index.html` en tu navegador web para ver el sitio web.
 
-## Structure
+## Estructura
 
-- `index.html` - Main website page with all camp information
+- `index.html` - Página principal del sitio web con toda la información del campamento
 
-Enjoy your visit to Campamento Estrellas! ✨
+¡Disfruta tu visita al Campamento Estrellas! ✨
